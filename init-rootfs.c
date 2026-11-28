@@ -802,7 +802,7 @@ static void kmsg_logger(void)
 	rfd = open("/dev/kmsg", O_RDONLY | O_CLOEXEC);
 	if (rfd < 0)
 		_exit(1);
-	wfd = open(LOGMNT_FILE, O_WRONLY | O_CREAT | O_APPEND | O_CLOEXEC,
+	wfd = open(LOGMNT_FILE, O_WRONLY | O_CREAT | O_TRUNC | O_CLOEXEC,
 		   0644);
 	if (wfd < 0)
 		_exit(1);
