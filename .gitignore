@@ -1,2 +1,5 @@
 /init
 /cpio_list
+/firmware/mediatek/mt6653/BT_Addr
+/firmware/mediatek/mt6653/CONNXO
+/firmware/mediatek/mt6653/BT_TX_POWER_LIMIT
